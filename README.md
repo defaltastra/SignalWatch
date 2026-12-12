@@ -11,6 +11,17 @@
 - **Alerts & Events**: Severity-tiered incident queue (`critical`, `warning`, `info`) with acknowledgement, resolution, filtering, and full event audit log.
 - **Settings & Creators**: Configurable polling cadence, SLA alert thresholds, FastAPI environment profile viewer, and dedicated Creators showcase for **Oussama El Harti** and **Racha Achi**.
 
+## Screenshots
+
+### Network Overview Dashboard
+![SignalWatch Overview Dashboard](dashboard.png)
+
+### Interactive Network Topology
+![SignalWatch Network Topology](topology.png)
+
+### Fault Simulator
+![SignalWatch Fault Simulator](fault.png)
+
 ## Quick Start (Frontend)
 
 ```bash
@@ -368,5 +379,25 @@ Return structured JSON errors for 4xx/5xx responses so `httpRequest` in `src/ser
 
 ## Creators
 
-- **Oussama El Harti** — Cybersecurity Engineering & Full-Stack Development ([LinkedIn](https://www.linkedin.com/in/oussama-el-harti-b65682249/))
-- **Racha Achi** — Telecommunications Engineering & Network Systems ([LinkedIn](https://www.linkedin.com/in/racha-achi-794023320/))
+<table>
+  <tr>
+    <td align="center" width="160">
+      <img src="public/creators/oussama.png" alt="Oussama El Harti" width="110" height="110" style="border-radius: 12px;" />
+    </td>
+    <td>
+      <strong>Oussama El Harti</strong><br/>
+      <em>Cybersecurity Engineering &amp; Full-Stack Development</em><br/>
+      <a href="https://www.linkedin.com/in/oussama-el-harti-b65682249/">LinkedIn Profile</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="160">
+      <img src="public/creators/racha.png" alt="Racha Achi" width="110" height="110" style="border-radius: 12px;" />
+    </td>
+    <td>
+      <strong>Racha Achi</strong><br/>
+      <em>Telecommunications Engineering &amp; Network Systems</em><br/>
+      <a href="https://www.linkedin.com/in/racha-achi-794023320/">LinkedIn Profile</a>
+    </td>
+  </tr>
+</table>
